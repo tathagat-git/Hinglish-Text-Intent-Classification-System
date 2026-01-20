@@ -1,0 +1,145 @@
+text,intent
+hello,greeting
+hi,greeting
+hey,greeting
+hello assistant,greeting
+hi assistant,greeting
+namaste,greeting
+namaste assistant,greeting
+hello bhai,greeting
+hi bro,greeting
+hey yaar,greeting
+good morning,greeting
+good evening,greeting
+good afternoon,greeting
+hello kaise ho,greeting
+hi how are you,greeting
+hello dost,greeting
+hey buddy,greeting
+hello sir,greeting
+hi madam,greeting
+namaskar,greeting
+book a cab,booking
+cab book karo,booking
+mujhe cab book karni hai,booking
+book a taxi for me,booking
+ek taxi book kar do,booking
+ride schedule karo,booking
+kal ke liye cab book karo,booking
+book a ride for tomorrow,booking
+mujhe train ticket book karni hai,booking
+book train ticket,booking
+flight ticket book karo,booking
+book a flight for today,booking
+mujhe bus ticket chahiye,booking
+movie ticket book karo,booking
+hotel room book karo,booking
+book hotel for tonight,booking
+appointment book karo,booking
+doctor appointment book karo,booking
+schedule a meeting,booking
+meeting schedule kar do,booking
+ride reserve karo,booking
+cab reserve karo,booking
+ticket confirm karo,booking
+book my booking,booking
+aaj weather kaisa hai,query
+what is the weather today,query
+aaj mausam kaisa hai,query
+kal ka weather batao,query
+tell me the weather,query
+what time is it,query
+abhi time kya ho raha hai,query
+time batao,query
+today date kya hai,query
+aaj ka date batao,query
+what day is today,query
+aaj ka din kya hai,query
+how far is delhi,query
+delhi kitna door hai,query
+mera location kya hai,query
+where am i,query
+battery kitni bachi hai,query
+phone battery status,query
+internet speed kya hai,query
+network slow kyun hai,query
+news dikhao,query
+aaj ki news batao,query
+score kya hai,query
+match ka score batao,query
+traffic kaisa hai,query
+app kaam nahi kar raha,complaint
+app not working,complaint
+ye app crash ho gaya,complaint
+application open nahi ho rahi,complaint
+problem aa rahi hai,complaint
+issue face kar raha hoon,complaint
+mujhe error aa raha hai,complaint
+booking fail ho gayi,complaint
+payment fail ho gaya,complaint
+service bahut slow hai,complaint
+network issue aa raha hai,complaint
+support reply nahi kar raha,complaint
+customer care respond nahi kar raha,complaint
+bahut ganda experience hai,complaint
+i am not happy with the service,complaint
+this is frustrating,complaint
+issue resolve nahi hua,complaint
+problem fix karo,complaint
+app hang ho raha hai,complaint
+server down lag raha hai,complaint
+bahut issue aa rahe hain,complaint
+refund nahi mila,complaint
+galat charge ho gaya,complaint
+complaint register karo,complaint
+bye,goodbye
+goodbye,goodbye
+bye bye,goodbye
+see you,goodbye
+see you later,goodbye
+phir milenge,goodbye
+chalo bye,goodbye
+exit app,goodbye
+close app,goodbye
+stop now,goodbye
+quit,goodbye
+band karo,goodbye
+conversation end karo,goodbye
+thanks bye,goodbye
+ok bye,goodbye
+shukriya bye,goodbye
+talk to you later,goodbye
+milte hain baad mein,goodbye
+bye assistant,goodbye
+good night bye,goodbye
+see you bye,goodbye
+okay bye,goodbye
+alright bye,goodbye
+good night,goodbye
+good night assistant,goodbye
+talk later,goodbye
+call you later,goodbye
+milte hain,goodbye
+phir baat karte hain,goodbye
+abhi ke liye bye,goodbye
+bas itna hi,goodbye
+kaam khatam,goodbye
+end karo,goodbye
+session end karo,goodbye
+app band karo,goodbye
+stop assistant,goodbye
+exit now,goodbye
+close everything,goodbye
+terminate session,goodbye
+disconnect,goodbye
+thanks bye,goodbye
+thank you bye,goodbye
+shukriya,goodbye
+dhanyavaad bye,goodbye
+ok thank you bye,goodbye
+i am done,goodbye
+nothing else,goodbye
+no more queries,goodbye
+stop listening,goodbye
+goodbye assistant,goodbye
+
